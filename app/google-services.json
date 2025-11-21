@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "628307090484",
+    "project_id": "sogainteligente-1697a",
+    "storage_bucket": "sogainteligente-1697a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:628307090484:android:a551fc3af66c010009fe61",
+        "android_client_info": {
+          "package_name": "com.example.kirikirisoga"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCh8Ep78APhBbxb3yypLHYyCy41cm88N0k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

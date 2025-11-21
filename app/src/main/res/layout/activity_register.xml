@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#12001F">
+
+
+    <ImageView
+        android:id="@+id/logoImage"
+        android:layout_width="73dp"
+        android:layout_height="62dp"
+        android:layout_marginTop="64dp"
+        android:contentDescription="Logo"
+        android:src="@drawable/logo_soga"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tituloPrincipal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Crear Cuenta"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/subtituloBienvenido"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="96dp"
+        android:text="Bienvenido"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.119"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tituloPrincipal" />
+
+    <TextView
+        android:id="@+id/subtituloMensaje"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="30dp"
+        android:layout_marginTop="4dp"
+        android:gravity=""
+        android:text="Crea una cuenta para comenzar"
+        android:textColor="#BBBBBB"
+        android:textSize="15sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/subtituloBienvenido" />
+
+    <TextView
+        android:id="@+id/labelNombre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nombre"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        app:layout_constraintTop_toBottomOf="@id/subtituloMensaje"
+        android:layout_marginTop="25dp"
+        android:layout_marginStart="30dp"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/btnNombre"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:text="Ingresar Nombre"
+        android:textColor="#676e70"
+        android:background="#1c1c2d"
+        android:gravity="start|center_vertical"
+        android:paddingStart="15dp"
+        android:textSize="14sp"
+        app:layout_constraintTop_toBottomOf="@id/labelNombre"
+        android:layout_marginTop="5dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="30dp" />
+
+    <TextView
+        android:id="@+id/labelCorreo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Correo electrónico"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        app:layout_constraintTop_toBottomOf="@id/btnNombre"
+        android:layout_marginTop="15dp"
+        android:layout_marginStart="30dp"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/btnCorreo"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:text="tu.correo@ejemplo.com"
+        android:textColor="#676e70"
+        android:background="#1c1c2d"
+        android:gravity="start|center_vertical"
+        android:paddingStart="15dp"
+        android:textSize="14sp"
+        app:layout_constraintTop_toBottomOf="@id/labelCorreo"
+        android:layout_marginTop="5dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="30dp" />
+
+
+    <TextView
+        android:id="@+id/labelPassword"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Contraseña"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        app:layout_constraintTop_toBottomOf="@id/btnCorreo"
+        android:layout_marginTop="15dp"
+        android:layout_marginStart="30dp"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/btnPassword"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:text="Crea una contraseña"
+        android:textColor="#676e70"
+        android:background="#1c1c2d"
+        android:gravity="start|center_vertical"
+        android:paddingStart="15dp"
+        android:textSize="14sp"
+        app:layout_constraintTop_toBottomOf="@id/labelPassword"
+        android:layout_marginTop="5dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="30dp" />
+
+
+    <TextView
+        android:id="@+id/labelConfirmPassword"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Confirmar contraseña"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        app:layout_constraintTop_toBottomOf="@id/btnPassword"
+        android:layout_marginTop="15dp"
+        android:layout_marginStart="30dp"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/btnConfirmPassword"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:text="Crea una contraseña"
+        android:textColor="#676e70"
+        android:background="#1c1c2d"
+        android:gravity="start|center_vertical"
+        android:paddingStart="15dp"
+        android:textSize="14sp"
+        app:layout_constraintTop_toBottomOf="@id/labelConfirmPassword"
+        android:layout_marginTop="5dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="30dp" />
+
+
+    <Button
+        android:id="@+id/btnCrearCuenta"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:text="Crear Cuenta"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:layout_marginTop="25dp"
+        android:layout_marginHorizontal="30dp"
+        android:background="#7e12ed"
+        app:layout_constraintTop_toBottomOf="@id/btnConfirmPassword"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <TextView
+        android:id="@+id/txtLoginRedirect"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="¿Ya tienes cuenta? Inicia sesión"
+        android:textColor="#9A5CFF"
+        android:textSize="14sp"
+        app:layout_constraintTop_toBottomOf="@id/btnCrearCuenta"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="15dp"/>
+</androidx.constraintlayout.widget.ConstraintLayout>
